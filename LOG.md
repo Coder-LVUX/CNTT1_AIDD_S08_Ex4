@@ -42,13 +42,13 @@ Phần này Nam đã ghi trong lúc hỏi đáp với agent (bản minh họa do
 
 ## 4. Lập plan
 
-- Tên tệp plan: ...
-- `node check.mjs plan <tệp plan>`: ...
-- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): ...
+- Tên tệp plan: `docs/plans/task-search-filter.md`
+- `node check.mjs plan <tệp plan>`: Kết quả: 7/7 mục đạt (19/19 tiêu chí của spec có lệnh kiểm).
+- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): Đủ 7 task nhỏ, đúng thứ tự phụ thuộc (tạo `src/utils/text.js` dùng lại `cleanTitle` → kiểm tra query → lọc `assignee_id`/`done`/`due_from`/`due_to` → tìm kiếm `q` → cập nhật `docs/api.md` → thêm `test/tasks-search-filter.test.js` → dừng để đọc diff). `Consumes` chỉ nhắc task đứng trước, mọi task có lệnh `Run:` và `Expected:` so được, không có bước `git commit` (đúng `AGENTS.md`), không sửa `data/` hay test có sẵn.
 
 ## 5. Số liệu
 
 | Phần | Lượt gửi cho agent | Lần từ chối xin quyền | Agent có sửa src/ hay test/ không |
 |---|---|---|---|
 | Brainstorm | 7 | 0 | Không |
-| Plan | ... | ... | ... |
+| Plan | 1 | 0 | Không |
